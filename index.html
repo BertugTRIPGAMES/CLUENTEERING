@@ -6,9 +6,18 @@
     <title>Cluenteering</title>
     <link rel="icon" type="image/x-icon" href="Assetas/Cluenteering.png">
     <style>
+        .logo {
+            padding-top: 10%;
+            padding-bottom: 5%;
+        }
+        .main {
+            padding-top: 5%;
+            padding-bottom: 5%;
+        }
         .releasecheck {
             position: absolute;
         }
+
         body{ background-image: url(Assetas/Bg\ shit.jpeg);
               background-repeat: no-repeat;
               background-size: cover;
@@ -16,8 +25,7 @@
               background-position-y: top;
 
         }
-        img{
-            padding-top: 10%;
+        .logo img{
             padding-left: 1%;
             padding-right: 1%;
         }
@@ -206,28 +214,19 @@
             document.getElementById("wrongPinMessage").style.display = "block";
         }
     </script>
-    <center>
+
+    <center><div class="logo">
         <img src="Assetas/Cluenteering.png" alt="yo get a better internet" width="10%">
         <img src="Assetas/Cluenteering text.png" alt="yo get a better internet (Slowed + ReverB)" width="40%">
-    </center>
-    <pre>
+    </div></center>
 
+    <center><div class="main"><button class="btngetstarted" onclick="openPopup()">GET STARTED</button></div></center>
 
-
-
-
-    </pre>
-    <center><button class="btngetstarted" onclick="openPopup()">GET STARTED</button></center>
-    <pre>
-
-
-
-
-
-
-    </pre>
     <div id="overlay" class="overlay" onclick="closePopup()"></div>
-    <p id="releasecheck">Cluenteering Beta Release Version 1.1.0</p>
+
+    <p id="releasecheck">Cluenteering Beta Release Version 1.1.2</p>
     <p id="releasecheck">Made and Distributed by Trip Games Unofficial</p>
+
+
 </body>
 </html>
